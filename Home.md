@@ -3,6 +3,7 @@
 * Weight
   * Import existing measurements
   * Plaintext
+    * CSV?
   * Gets synced with a safe place
 * Exercise
   * Trainer
