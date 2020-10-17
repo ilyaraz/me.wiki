@@ -2,6 +2,8 @@
 
 * Weight
   * Import existing measurements
+  * Plaintext
+  * Gets synced with a safe place
 * Exercise
   * Trainer
   * Garmin watch
