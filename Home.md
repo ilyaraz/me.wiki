@@ -1,7 +1,7 @@
 # What I would like to measure
 
-* Weight, daily
-* Exercise: whenever I do it
+* Weight
+* Exercise
   * Trainer
   * Garmin watch
 * Nutrition
